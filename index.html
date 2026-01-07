@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="block relative page-container">
+      <div class="flex header">
+        <h1 class="page-logo">YOUR NAME</h1>
+        <a href="#about" class="about-link">ABOUT</a>
+      </div>
+
+      <div class="block page-space">
+        <div class="page-scroll">
+          <div class="grid page-split">
+            <div class="flex relative center left-detail">
+              <div class="block left-inner">
+                <div class="block page-year">
+                  <span class="inline-block year">2024</span>
+                </div>
+
+                <h2 class="block page-title">
+                  <span class="title-slice-top">Creative</span>
+                  <span class="inline-block title-slice">Studio</span>
+                </h2>
+                <p class="page-subTitle">
+                  A modern approach to digital design and development, combining
+                  aesthetics with functionality.
+                </p>
+
+                <button class="open-case">OPEN CASE STUDY →</button>
+              </div>
+            </div>
+
+            <div class="relative right-detail">
+              <div class="flex relative column image-place">
+                <div class="image-item"></div>
+                <div class="image-item"></div>
+                <div class="image-item"></div>
+                <div class="image-item"></div>
+              </div>
+            </div>
+            <div class="flex absolute column center page-switcher">
+              <button class="switcher-active" data-index="0"></button>
+              <button class="switcher-inactive" data-index="1"></button>
+              <button class="switcher-inactive" data-index="2"></button>
+              <button class="switcher-inactive" data-index="3"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
